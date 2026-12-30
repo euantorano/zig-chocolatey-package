@@ -1,12 +1,12 @@
 $packageName = 'zig'
-$packageVersion = '0.17.0'
+$packageVersion = '0.17.1'
 $packageZipFileName = "zig-x86_64-windows-$packageVersion"
 $packageDownloadUrl = "https://ziglang.org/download/$packageVersion/$packageZipFileName.zip"
-$packageChecksum = 'b5663f69581dcf391293fbf16c06cb80d81d806545ce618b4d0bab7f0eb8c428'
+$packageChecksum = 'b03f477a1943673e02aca0f570e8030dffd536ce1f45cbc4d3326ec31159562e'
 $packageZipFileName32Bit = "zig-x86-windows-$packageVersion"
 $packageDownloadUrl32Bit = "https://ziglang.org/download/$packageVersion/$packageZipFileName32Bit.zip"
-$packageChecksum32Bit = 'c7b83507549c7bcd42cd58c4910b47037f4150ed7778e11b3684f130620969d1'
+$packageChecksum32Bit = 'a93f48164339ecc3c2d8f470d5b5d8ec54895db3aabdd1737c216ddf9284fd8d'
 $packageZipFileNameAarch64 = "zig-aarch64-windows-$packageVersion"
 $packageDownloadUrlAarch64 = "https://ziglang.org/download/$packageVersion/$packageZipFileNameAarch64.zip"
-$packageChecksumAarch64 = '0a59d91fa1cb40cf068e9b0954434ce973500c7a2ea749f1e01af62cdab52d26'
+$packageChecksumAarch64 = '4789895bdb1e312a2ea73b2a7c0a0cc8d2ab62ba6976e834a7c54cf443377c15'
 $packageChecksumType = 'sha256'
