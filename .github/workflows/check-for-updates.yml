@@ -9,7 +9,7 @@ jobs:
     environment: Chocolatey Community
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - id: check
         name: Run script
@@ -19,7 +19,7 @@ jobs:
 
       - name: Create Pull Request
         if: steps.check.conclusion == 'success'
-        uses: peter-evans/create-pull-request@v4
+        uses: peter-evans/create-pull-request@v8
         with:
           commit-message: Updated Zig version
           title: '[Automatic] Updated Zig Version'
